@@ -1,0 +1,11 @@
+[
+{"topic":"Budgeting","text":"A budget tracks income, essential expenses, discretionary expenses and savings. Compare planned and actual spending monthly. The 50/30/20 rule is an illustrative starting point, not a requirement."},
+{"topic":"Emergency fund","text":"An emergency fund is liquid savings for unexpected expenses. Three to six months of essential expenses is a common illustrative target; individual needs vary."},
+{"topic":"Investment and SIP","text":"A systematic investment plan contributes a fixed amount periodically. Diversification can reduce concentration risk but cannot eliminate losses. Returns are uncertain and fees reduce returns."},
+{"topic":"Loans and EMI","text":"An EMI is a periodic loan repayment including principal and interest. Compare effective annual costs, fees and repayment terms. Longer terms can reduce monthly payments but increase total interest."},
+{"topic":"Retirement","text":"Retirement planning considers future spending, inflation, savings, investment risk and time horizon. Projections are assumptions rather than guarantees."},
+{"topic":"Financial goals","text":"Define a target amount and deadline, account for existing savings, and calculate periodic contributions. Review progress and adjust assumptions regularly."},
+{"topic":"Insurance","text":"Insurance transfers specified financial risks subject to exclusions, limits and premiums. Compare coverage and policy terms rather than premium alone."},
+{"topic":"Tax","text":"Tax rules depend on jurisdiction and year. Verify current rules with official tax authorities or a qualified professional. This dataset contains no current tax rates."},
+{"topic":"Inflation","text":"Inflation reduces purchasing power. Real return is approximately nominal return minus inflation; the exact formula is (1+nominal return)/(1+inflation)-1."}
+]
